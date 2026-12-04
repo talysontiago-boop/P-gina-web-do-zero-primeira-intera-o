@@ -9,6 +9,10 @@
   --fonte-texto:'Segoe UI', sans-serif ;
 }
 
+*{
+  transition: background-color 0.5s ease;
+}
+
 .tema-escuro{
   --cor-primaria: rgb(117, 107, 139);
   --cor-secundaria: rgb(109, 105, 117);
@@ -25,6 +29,10 @@
 
 .tema-escuro p{
   color: var(--cor-texto)
+}
+
+.tema-escuro .btn-tema-escuro{
+  background-color: var(--cor-secundaria);
 }
 
 body{
@@ -53,7 +61,7 @@ flex-wrap: wrap;
 
 article{
     display: flex;
-    border: 1px solid var(--cor-primaria);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 3);
 
     flex-direction: column;
     gap: 16px;
